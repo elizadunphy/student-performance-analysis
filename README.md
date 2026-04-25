@@ -55,6 +55,38 @@ The project includes:
 
 ---
 
+## 📊 Visualisations
+
+### Distribution of Final Grades
+![Final Grades Histogram](histogram_final_grades.png)
+
+---
+
+### Final Grades by Parental Education
+![Parental Education Bar Chart](parental_education_bar.png)
+
+---
+
+### Final Grades by Study Time (Box Plot)
+![Study Time Boxplot](studytime_boxplot.png)
+
+---
+
+### Average Final Grade by Study Time
+![Study Time Average Bar](studytime_average_bar.png)
+
+---
+
+### Absences vs Final Grades
+![Absences Scatter](absences_vs_grades_scatter.png)
+
+---
+
+### Correlation Between Variables
+![Correlation Heatmap](correlation_heatmap.png)
+
+---
+
 ## 📈 Outcome
 
 This project demonstrates the use of data analysis and visualisation techniques to explore real-world datasets and present insights clearly.
