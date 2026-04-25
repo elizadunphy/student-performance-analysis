@@ -42,6 +42,17 @@ The project includes:
 - Scatter plot — absences vs grades  
 - Heatmap — correlation between variables  
 
+
+---
+
+## 📌 Key Findings
+
+- Students with higher study time generally achieved better final grades  
+- Increased absences showed a negative relationship with academic performance  
+- Students with previous failures tended to achieve lower final grades  
+- Parental education showed some variation in average student performance, but with less clear impact compared to study habits  
+
+
 ---
 
 ## 📈 Outcome
