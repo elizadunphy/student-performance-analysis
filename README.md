@@ -52,6 +52,7 @@ The project includes:
 - Students with previous failures tended to achieve lower final grades  
 - Parental education showed some variation in average student performance, but with less clear impact compared to study habits  
 
+These findings highlight the importance of study habits and attendance as key drivers of academic performance.
 
 ---
 
