@@ -58,29 +58,29 @@ The project includes:
 ## 📊 Visualisations
 
 ### Distribution of Final Grades
-![Final Grades Histogram](histogram_final_grades.png)
+![Final Grades Histogram](images/histogram_final_grades.png)
 
 ---
 
 ### Final Grades by Parental Education
-![Parental Education Bar Chart](parental_education_bar.png)
+![Parental Education Bar Chart](images/parental_education_bar.png)
 
 ---
 
 ### Final Grades by Study Time
-![Study Time Boxplot](studytime_boxplot.png)
+![Study Time Boxplot](images/studytime_boxplot.png)
 
 ---
 
 ### Average Final Grade by Study Time
-![Study Time Average Bar](studytime_average_bar.png)
+![Study Time Average Bar](images/studytime_average_bar.png)
 
 ---
 
 ### Absences vs Final Grades
-![Absences Scatter](absences_vs_grades_scatter.png)
+![Absences Scatter](images/absences_vs_grades_scatter.png)
 
 ---
 
 ### Correlation Between Variables
-![Correlation Heatmap](correlation_heatmap.png)
+![Correlation Heatmap](images/correlation_heatmap.png)
