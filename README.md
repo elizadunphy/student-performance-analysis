@@ -1,6 +1,6 @@
 # 📊 Student Performance Analysis
 
-This project analyses student performance data to identify factors that may influence academic results.
+A Python-based exploratory data analysis project examining key factors influencing student academic performance using the UCI dataset.
 
 The dataset includes variables such as study time, absences, previous failures, and parental education levels. The aim is to explore how these factors relate to final student grades.
 
