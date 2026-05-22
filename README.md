@@ -73,6 +73,7 @@ The project includes:
 - Parental education showed some variation in outcomes, but appeared less influential than study time, attendance and previous failures.
 - Final grade (G3) was used as the main outcome variable throughout the analysis.
 
+
 Overall, study time, attendance and previous academic history appear to have the strongest relationship with student outcomes in this dataset.
 
 ---
