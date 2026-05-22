@@ -1,10 +1,19 @@
 # 📊 Student Performance Analysis
 
-Analysis of student performance data using Python (Pandas, Matplotlib, Seaborn).
+This project analyses student academic performance data using Python and data visualisation techniques to identify patterns between study habits, attendance, previous academic performance and final grades.
+
+The analysis was completed using Python libraries including Pandas, Matplotlib and Seaborn.
 
 The dataset includes variables such as study time, absences, previous failures, and parental education. Final grade (G3) is used as the main outcome to examine how these factors relate to performance.
 
 The dataset required basic cleaning, including handling delimiter formatting and preparing variables for analysis.
+
+---
+
+## 📊 Project Summary
+
+This project explores factors associated with student academic performance using Python-based data analysis and visualisation. The aim is to identify patterns in study time, attendance, previous failures and parental education, and examine how these relate to final grades.
+
 ---
 
 ## 🔍 Analysis Focus
@@ -23,13 +32,24 @@ The dataset required basic cleaning, including handling delimiter formatting and
 
 ---
 
-## ⚙️ Tools Used
+## 🧰 Tools Used
 
 - Python  
 - Pandas  
 - Matplotlib  
 - Seaborn  
 - Google Colab  
+
+---
+
+## 🛠️ Key Skills Demonstrated 
+
+- Data cleaning and preparation
+- Exploratory data analysis
+- Data visualisation
+- Use of Python libraries including Pandas, Matplotlib and Seaborn
+- Interpreting relationships between variables
+- Presenting findings clearly in a GitHub portfolio format
 
 ---
 
@@ -43,18 +63,17 @@ The project includes:
 - Scatter plot — absences vs grades  
 - Heatmap — correlation between variables  
 
-
 ---
 
-## 📌 Key Findings
+## 📈 Key Findings
 
-- Higher study time is associated with better final grades  
-- Increased absences tend to correlate with lower performance  
-- Previous failures are strongly linked to lower final grades  
-- Parental education shows some variation, but less impact than study time and attendance
-- G3 (final grade) was used as the primary outcome variable across all analysis  
+- Students with higher study time generally achieved stronger final grades.
+- Increased absences were associated with lower performance.
+- Previous academic failures were strongly linked to lower final grades.
+- Parental education showed some variation in outcomes, but appeared less influential than study time, attendance and previous failures.
+- Final grade (G3) was used as the main outcome variable throughout the analysis.
 
-Overall, study time and attendance appear to have the strongest relationship with student outcomes in this dataset.
+Overall, study time, attendance and previous academic history appear to have the strongest relationship with student outcomes in this dataset.
 
 ---
 
