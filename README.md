@@ -1,18 +1,12 @@
 # 📊 Student Performance Analysis
 
-This project analyses student academic performance data using Python and data visualisation techniques to identify patterns between study habits, attendance, previous academic performance and final grades.
+This project analyses student academic performance data using Python to identify patterns between study habits, attendance, previous academic performance and final grades.
 
-The analysis was completed using Python libraries including Pandas, Matplotlib and Seaborn.
+The analysis was completed using Pandas, Matplotlib and Seaborn.
 
-The dataset includes variables such as study time, absences, previous failures, and parental education. Final grade (G3) is used as the main outcome to examine how these factors relate to performance.
+The dataset includes variables such as study time, absences, previous failures and parental education. Final grade (G3) was used as the primary outcome measure.
 
-The dataset required basic cleaning, including handling delimiter formatting and preparing variables for analysis.
-
----
-
-## 📊 Project Summary
-
-This project explores factors associated with student academic performance using Python-based data analysis and visualisation. The aim is to identify patterns in study time, attendance, previous failures and parental education, and examine how these relate to final grades.
+The dataset was cleaned and prepared prior to analysis, including delimiter formatting and variable preparation.
 
 ---
 
@@ -26,7 +20,7 @@ This project explores factors associated with student academic performance using
 ---
 
 ## 📁 Dataset
-
+Dataset contains 395 student records with 33 demographic, behavioural and academic variables.
 - Source: UCI Machine Learning Repository  
 - Dataset: Student Performance Dataset  
 
@@ -67,7 +61,7 @@ The project includes:
 
 ## 📈 Key Findings
 
-- Students with higher study time generally achieved stronger final grades.
+- Students reporting higher study time generally achieved higher final grades.
 - Increased absences were associated with lower performance.
 - Previous academic failures were strongly linked to lower final grades.
 - Parental education showed some variation in outcomes, but appeared less influential than study time, attendance and previous failures.
@@ -107,3 +101,10 @@ Overall, study time, attendance and previous academic history appear to have the
 
 ### Correlation Between Variables
 ![Correlation Heatmap](images/correlation_heatmap.png)
+
+---
+
+## 📄 Project Files
+
+- Student_Performance_Analysis.ipynb
+- Student_Performance_Analysis_Summary.pdf
