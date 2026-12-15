@@ -2,7 +2,7 @@
 
 ## 📌 Overview
 
-An educational analytics project exploring student academic outcomes using Python. The analysis examines relationships between assessment results, study habits, attendance, previous academic failures and family background.
+An educational analytics project exploring student academic outcomes using Python and Power BI. The analysis examines relationships between assessment results, study habits, attendance, previous academic failures and family background.
 
 The project demonstrates how educational data can be prepared, analysed and presented to support academic performance reporting, programme coordination and quality enhancement. It is an independent portfolio project based on publicly available secondary-school data, not institutional data from RCSI or ATU.
 
@@ -37,7 +37,7 @@ Source: Cortez, P. (2008). *Student Performance* [Dataset]. UCI Machine Learning
 
 ## 🧰 Tools & Technologies
 
-Python · Pandas · NumPy · Matplotlib · Seaborn · Google Colab
+Python · Pandas · NumPy · Matplotlib · Seaborn · Google Colab · Power BI Desktop · Power Query · DAX
 
 ## 🛠️ Methodology
 
@@ -46,6 +46,7 @@ Python · Pandas · NumPy · Matplotlib · Seaborn · Google Colab
 3. Generate descriptive statistics and grouped summaries.
 4. Explore relationships through charts and a correlation heatmap.
 5. Interpret the findings and consider their application to educational reporting.
+6. Develop an interactive Power BI report with a data model, DAX measures, KPI cards and slicers.
 
 ---
 
@@ -59,6 +60,8 @@ Python · Pandas · NumPy · Matplotlib · Seaborn · Google Colab
 | Mean final grade (G3) | 11.91 / 20 |
 | Median final grade | 12 / 20 |
 | Mean recorded absences | 3.66 |
+| Students scoring at least 10/20 | 549 of 649 (84.6%) |
+| Students scoring 10–14 inclusive | 418 (64.4%) |
 
 - Earlier assessment grades show the clearest positive associations with final results among the variables compared in the correlation heatmap.
 - Students reporting more study time tend to have modestly higher average grades.
@@ -67,6 +70,22 @@ Python · Pandas · NumPy · Matplotlib · Seaborn · Google Colab
 - Average results vary across parental education categories; these differences should be interpreted cautiously.
 
 These findings are descriptive and do not establish causal relationships.
+
+---
+
+## 📊 Power BI Dashboard
+
+The interactive Power BI report complements the Python exploratory analysis with a management-reporting view of student performance. It includes four KPI cards, grade distributions, and comparisons of average final grades by study time, previous academic failures and school.
+
+![Student Performance & Educational Analytics Power BI dashboard](PowerBi/student_performance_dashboard.png)
+
+**Interactive filters:** School, sex, weekly study time and previous academic failures. The KPIs and charts respond to the selected filters. Average grade charts use a consistent 0–20 scale.
+
+The 10/20 threshold is illustrative, not an institutional pass standard.
+
+[Download the Power BI report (.pbix)](PowerBi/StudentPerformance.pbix) · [View the dashboard image](PowerBi/student_performance_dashboard.png)
+
+Open the `.pbix` file in Power BI Desktop to explore the report. If refreshing from the CSV on a different computer, update the data source path if prompted.
 
 ---
 
@@ -109,13 +128,16 @@ The approach could be adapted to academic reporting in higher and professional e
 ## 📄 Project Files & Reproducibility
 
 - [Python analysis notebook](student_performance_analysis.ipynb)
-- [Original project summary](student_performance_analysis_summary.pdf)
+- [Project summary (PDF)](student_performance_analysis_summary.pdf)
+- [Input dataset (CSV)](student_performance_data.csv)
 - [Chart images](images/)
+- [Power BI report](PowerBi/StudentPerformance.pbix)
+- [Power BI dashboard preview](PowerBi/student_performance_dashboard.png)
 
 To reproduce the existing notebook:
 
-1. Download the Student Performance dataset from UCI and extract `student-por.csv` (the Portuguese language dataset).
-2. Save a copy as `student_performance_data.csv` in the notebook's working directory, matching the filename expected by the existing code.
+1. Download the CSV linked above (or extract `student-por.csv` from the official UCI dataset).
+2. Keep the filename `student_performance_data.csv` and place it in the notebook's working directory. Retain the original semicolon-delimited format.
 3. Open the notebook in Google Colab or Jupyter with Python, Pandas, NumPy, Matplotlib and Seaborn installed.
 4. Run all cells in order and compare the results with the saved outputs.
 
